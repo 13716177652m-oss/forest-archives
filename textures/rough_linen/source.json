@@ -1,0 +1,7 @@
+{
+  "source": "https://polyhaven.com/a/rough_linen",
+  "license": "CC0",
+  "resolution": "1k",
+  "authors": "Rico Cilliers / colormass",
+  "notes": "Diffuse sampled as luminance in shader to preserve warm beige curtain color."
+}

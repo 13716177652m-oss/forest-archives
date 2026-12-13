@@ -1,0 +1,10 @@
+{
+  "source": "https://polyhaven.com/a/dirty_carpet",
+  "license": "CC0",
+  "resolution": "1k",
+  "maps": [
+    "diff",
+    "nor_gl",
+    "rough"
+  ]
+}
